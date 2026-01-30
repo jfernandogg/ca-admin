@@ -1,0 +1,15 @@
+services:
+  ca-admin:
+    build: .
+    container_name: mTLS-manager
+    ports:
+      - "8501:8501"
+    volumes:
+      - ca_storage:/app/ca_storage
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+
+volumes:
+  ca_storage:
+    external: true

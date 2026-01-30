@@ -9,7 +9,7 @@ from cryptography.hazmat.primitives.asymmetric import rsa
 from cryptography.hazmat.primitives.serialization import pkcs12
 
 # --- CONFIGURACIÓN DE RUTAS ---
-STORAGE_DIR = "ca_data"
+STORAGE_DIR = "ca_storage"
 CA_KEY_PATH = os.path.join(STORAGE_DIR, "mi_ca_interna.key")
 CA_CERT_PATH = os.path.join(STORAGE_DIR, "mi_ca_interna.crt")
 LOG_FILE_PATH = os.path.join(STORAGE_DIR, "issued_certs.csv")
